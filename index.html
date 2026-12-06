@@ -9,49 +9,47 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#0F172A;
-  --bg2:#111B30;
-  --card:#1E293B;
-  --card2:#273449;
-  --ink:#F1F5F9;
-  --marigold:#FBBF24;
-  --celeste:rgba(245,158,11,0.30);
-  --celeste-tint:#2A2414;
-  --herb:#4ADE80;
-  --accent:#F59E0B;
-  --accent-hover:#FBBF24;
-  --on-accent:#1C1917;
-  --accent-ink:#FCD34D;
-  --success:#4ADE80;
-  --danger:#F87171;
-  --warn-ink:#FB923C;
-  --text:#F1F5F9;
-  --text2:#B6C2D1;
-  --text3:#94A3B8;
-  --border:#334155;
-  --border-hover:#64748B;
-  --font:'Plus Jakarta Sans',sans-serif;
+--bg:#0F172A;
+--bg2:#111B30;
+--card:#1E293B;
+--card2:#273449;
+--ink:#F1F5F9;
+--marigold:#FBBF24;
+--celeste:rgba(245,158,11,0.30);
+--celeste-tint:#2A2414;
+--herb:#4ADE80;
+--accent:#F59E0B;
+--accent-hover:#FBBF24;
+--on-accent:#1C1917;
+--accent-ink:#FCD34D;
+--success:#4ADE80;
+--danger:#F87171;
+--warn-ink:#FB923C;
+--text:#F1F5F9;
+--text2:#B6C2D1;
+--text3:#94A3B8;
+--border:#334155;
+--border-hover:#64748B;
+--font:'Plus Jakarta Sans',sans-serif;
 }
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:var(--font);overflow-x:hidden;line-height:1.6}
-
 /* ── SCROLLBAR ── */
 ::-webkit-scrollbar{width:4px}
 ::-webkit-scrollbar-track{background:var(--bg)}
 ::-webkit-scrollbar-thumb{background:var(--border-hover);border-radius:2px}
-
 /* ── NAV ── */
 nav{
-  position:fixed;top:0;left:0;right:0;z-index:200;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:1rem 3rem;
-  background:rgba(15,23,42,0.85);
-  backdrop-filter:blur(20px);
-  border-bottom:1px solid var(--border);
+position:fixed;top:0;left:0;right:0;z-index:200;
+display:flex;align-items:center;justify-content:space-between;
+padding:1rem 3rem;
+background:rgba(15,23,42,0.85);
+backdrop-filter:blur(20px);
+border-bottom:1px solid var(--border);
 }
 .nav-logo{
-  font-size:1.2rem;font-weight:800;color:var(--text);text-decoration:none;
-  letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;
+font-size:1.2rem;font-weight:800;color:var(--text);text-decoration:none;
+letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;
 }
 .nav-logo span{color:var(--accent)}
 .nav-links{display:flex;align-items:center;gap:2.5rem;list-style:none}
@@ -61,134 +59,128 @@ nav{
 .nav-social{width:32px;height:32px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--text2);font-size:12px;font-weight:600;transition:all .2s}
 .nav-social:hover{border-color:var(--accent);color:var(--accent)}
 .btn-hire{
-  background:var(--accent);color:var(--on-accent);padding:.55rem 1.4rem;
-  border-radius:100px;font-weight:700;font-size:.875rem;
-  text-decoration:none;transition:all .2s;white-space:nowrap;
-  display:inline-flex;align-items:center;gap:6px;
+background:var(--accent);color:var(--on-accent);padding:.55rem 1.4rem;
+border-radius:100px;font-weight:700;font-size:.875rem;
+text-decoration:none;transition:all .2s;white-space:nowrap;
+display:inline-flex;align-items:center;gap:6px;
 }
 .btn-hire:hover{background:var(--accent-hover);color:var(--on-accent);transform:translateY(-1px)}
-
 /* ── HERO ── */
 #hero{
-  min-height:100vh;display:flex;align-items:center;
-  position:relative;overflow:hidden;padding-top:5rem;
+min-height:100vh;display:flex;align-items:center;
+position:relative;overflow:hidden;padding-top:5rem;
 }
 .hero-glow{
-  position:absolute;inset:0;pointer-events:none;
-  background:
-    radial-gradient(ellipse 70% 60% at 15% 50%,rgba(51,65,85,0.55) 0%,transparent 60%),
-    radial-gradient(ellipse 50% 50% at 75% 60%,rgba(245,158,11,0.10) 0%,transparent 55%);
+position:absolute;inset:0;pointer-events:none;
+background:
+radial-gradient(ellipse 70% 60% at 15% 50%,rgba(51,65,85,0.55) 0%,transparent 60%),
+radial-gradient(ellipse 50% 50% at 75% 60%,rgba(245,158,11,0.10) 0%,transparent 55%);
 }
 .hero-watermark{
-  position:absolute;right:6%;bottom:8%;
-  font-size:clamp(7rem,15vw,14rem);font-weight:900;
-  color:rgba(241,245,249,0.03);letter-spacing:-.05em;
-  pointer-events:none;user-select:none;line-height:1;
+position:absolute;right:6%;bottom:8%;
+font-size:clamp(7rem,15vw,14rem);font-weight:900;
+color:rgba(241,245,249,0.03);letter-spacing:-.05em;
+pointer-events:none;user-select:none;line-height:1;
 }
 .hero-inner{
-  max-width:1160px;margin:0 auto;padding:0 2rem;
-  display:grid;grid-template-columns:1.1fr 0.9fr;gap:3rem;align-items:center;
-  width:100%;
+max-width:1160px;margin:0 auto;padding:0 2rem;
+display:grid;grid-template-columns:1.1fr 0.9fr;gap:3rem;align-items:center;
+width:100%;
 }
 .hero-avail{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--celeste-tint);border:1px solid var(--celeste);
-  border-radius:100px;padding:6px 16px;
-  font-size:.78rem;color:var(--accent);font-weight:500;
-  margin-bottom:1.5rem;letter-spacing:.03em;
+display:inline-flex;align-items:center;gap:8px;
+background:var(--celeste-tint);border:1px solid var(--celeste);
+border-radius:100px;padding:6px 16px;
+font-size:.78rem;color:var(--accent);font-weight:500;
+margin-bottom:1.5rem;letter-spacing:.03em;
 }
 .hero-avail::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--marigold);animation:blink 2s infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
 h1.hero-name{
-  font-size:clamp(3.2rem,6vw,5.5rem);
-  font-weight:800;line-height:1.0;letter-spacing:-.04em;
-  margin-bottom:.75rem;
+font-size:clamp(3.2rem,6vw,5.5rem);
+font-weight:800;line-height:1.0;letter-spacing:-.04em;
+margin-bottom:.75rem;
 }
 h1.hero-name .g{color:var(--ink)}
 .hero-role{
-  font-size:1.1rem;font-weight:500;color:var(--ink);margin-bottom:1.25rem;
+font-size:1.1rem;font-weight:500;color:var(--ink);margin-bottom:1.25rem;
 }
 .hero-role strong{color:var(--ink);font-weight:700}
 .hero-desc{
-  font-size:.975rem;color:var(--text2);font-weight:400;
-  line-height:1.75;max-width:480px;margin-bottom:2rem;
+font-size:.975rem;color:var(--text2);font-weight:400;
+line-height:1.75;max-width:480px;margin-bottom:2rem;
 }
 .hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
 .btn-primary{
-  background:var(--accent);color:var(--on-accent);padding:.7rem 1.75rem;
-  border-radius:100px;font-weight:700;font-size:.9rem;
-  text-decoration:none;transition:all .2s;
-  display:inline-flex;align-items:center;gap:8px;
+background:var(--accent);color:var(--on-accent);padding:.7rem 1.75rem;
+border-radius:100px;font-weight:700;font-size:.9rem;
+text-decoration:none;transition:all .2s;
+display:inline-flex;align-items:center;gap:8px;
 }
 .btn-primary:hover{background:var(--accent-hover);color:var(--on-accent);transform:translateY(-1px)}
 .btn-outline{
-  background:transparent;color:var(--ink);
-  padding:.7rem 1.75rem;border-radius:100px;
-  border:1px solid var(--border-hover);
-  font-weight:600;font-size:.9rem;text-decoration:none;
-  display:inline-flex;align-items:center;gap:8px;transition:all .2s;
+background:transparent;color:var(--ink);
+padding:.7rem 1.75rem;border-radius:100px;
+border:1px solid var(--border-hover);
+font-weight:600;font-size:.9rem;text-decoration:none;
+display:inline-flex;align-items:center;gap:8px;transition:all .2s;
 }
 .btn-outline:hover{background:var(--celeste-tint);border-color:var(--accent);color:var(--accent-ink)}
 .hero-notice{
-  display:inline-flex;flex-direction:column;gap:6px;
-  background:var(--card);border:1px solid var(--border);
-  border-radius:14px;padding:10px 18px;font-size:.8rem;color:var(--text2);
+display:inline-flex;flex-direction:column;gap:6px;
+background:var(--card);border:1px solid var(--border);
+border-radius:14px;padding:10px 18px;font-size:.8rem;color:var(--text2);
 }
 .hero-notice span{color:var(--accent);font-weight:600}
-
 /* floating cards */
 .hero-right{position:relative;height:420px;display:flex;align-items:center;justify-content:center}
 .float-cards{position:relative;width:100%;height:100%}
 .fcard{
-  position:absolute;
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:16px;padding:1.25rem 1.4rem;
-  display:flex;flex-direction:column;align-items:flex-start;gap:8px;
-  min-width:150px;
-  animation:floatY 4s ease-in-out infinite;
-  transition:border-color .2s;
+position:absolute;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:16px;padding:1.25rem 1.4rem;
+display:flex;flex-direction:column;align-items:flex-start;gap:8px;
+min-width:150px;
+animation:floatY 4s ease-in-out infinite;
+transition:border-color .2s;
 }
 .fcard:hover{border-color:var(--border-hover)}
 .fcard-icon{
-  width:40px;height:40px;border-radius:10px;
-  background:var(--celeste-tint);
-  display:flex;align-items:center;justify-content:center;
-  font-size:18px;
+width:40px;height:40px;border-radius:10px;
+background:var(--celeste-tint);
+display:flex;align-items:center;justify-content:center;
+font-size:18px;
 }
 .fcard-title{font-size:.95rem;font-weight:700;color:var(--text)}
 .fcard-sub{font-size:.75rem;color:var(--text2);font-weight:400}
-
 .fcard:nth-child(1){top:0;right:10%;animation-delay:0s}
 .fcard:nth-child(2){top:35%;left:5%;animation-delay:1.3s}
 .fcard:nth-child(3){bottom:5%;right:15%;animation-delay:.7s}
 .fcard:nth-child(4){top:10%;left:30%;animation-delay:1.9s}
-
 @keyframes floatY{
-  0%,100%{transform:translateY(0)}
-  50%{transform:translateY(-12px)}
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-12px)}
 }
 .dots{position:absolute;left:0;top:40%;display:flex;flex-direction:column;gap:6px}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);opacity:.5}
 .dot:first-child{opacity:1}
-
 /* ── SECTION COMMON ── */
 section{padding:5.5rem 0}
 .container{max-width:1160px;margin:0 auto;padding:0 2rem}
 .sec-badge{
-  display:inline-flex;align-items:center;gap:6px;
-  background:var(--celeste-tint);border:1px solid var(--celeste);
-  border-radius:100px;padding:4px 14px;
-  font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--accent);font-weight:600;margin-bottom:.8rem;
+display:inline-flex;align-items:center;gap:6px;
+background:var(--celeste-tint);border:1px solid var(--celeste);
+border-radius:100px;padding:4px 14px;
+font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+color:var(--accent);font-weight:600;margin-bottom:.8rem;
 }
 h2.sec-title{
-  font-size:clamp(2rem,3.5vw,2.8rem);font-weight:800;
-  letter-spacing:-.03em;margin-bottom:.75rem;line-height:1.1;
+font-size:clamp(2rem,3.5vw,2.8rem);font-weight:800;
+letter-spacing:-.03em;margin-bottom:.75rem;line-height:1.1;
 }
 h2.sec-title span{color:var(--ink)}
 .sec-desc{color:var(--text2);font-size:1rem;font-weight:400;max-width:520px;line-height:1.7}
-
 /* ── ABOUT ── */
 #about{background:var(--bg2)}
 .about-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:5rem;align-items:start}
@@ -196,106 +188,104 @@ h2.sec-title span{color:var(--ink)}
 .skill-row-label{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:.5rem;font-weight:600}
 .skill-pills{display:flex;flex-wrap:wrap;gap:.4rem}
 .pill{
-  padding:5px 12px;font-size:.78rem;
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:100px;color:var(--text2);font-weight:400;
-  transition:all .2s;
+padding:5px 12px;font-size:.78rem;
+background:var(--card);
+border:1px solid var(--border);
+border-radius:100px;color:var(--text2);font-weight:400;
+transition:all .2s;
 }
 .pill:hover{background:var(--celeste-tint);color:var(--accent-ink);border-color:var(--accent)}
 .about-text p{color:var(--text2);font-weight:400;line-height:1.8;margin-bottom:1rem;font-size:.975rem}
 .about-text p strong{color:var(--text);font-weight:600}
 .timeline{margin-top:2rem;display:flex;flex-direction:column;gap:0}
 .titem{
-  display:grid;grid-template-columns:100px 1fr;gap:1rem;
-  padding:1.1rem 0;border-bottom:1px solid var(--border);
-  align-items:start;
+display:grid;grid-template-columns:100px 1fr;gap:1rem;
+padding:1.1rem 0;border-bottom:1px solid var(--border);
+align-items:start;
 }
 .titem:last-child{border-bottom:none}
 .tdate{font-size:.75rem;color:var(--text3);padding-top:3px;font-weight:500}
 .trole{font-weight:600;font-size:.9rem;margin-bottom:2px}
 .tco{font-size:.78rem;color:var(--accent)}
-
 /* stats row */
 .stats-row{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
-  margin-top:2.5rem;
+display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+margin-top:2.5rem;
 }
 .scard{
-  background:var(--card);border:1px solid var(--border);
-  border-radius:14px;padding:1.4rem;text-align:center;
-  transition:border-color .2s,background .2s;
+background:var(--card);border:1px solid var(--border);
+border-radius:14px;padding:1.4rem;text-align:center;
+transition:border-color .2s,background .2s;
 }
 .scard:hover{border-color:var(--border-hover);background:var(--card2)}
 .scard-num{font-size:1.9rem;font-weight:800;letter-spacing:-.03em;color:var(--text)}
 .scard-num span{color:var(--accent)}
 .scard-lbl{font-size:.75rem;color:var(--text3);margin-top:.25rem;font-weight:400}
-
 /* ── PROJECTS ── */
 #projects{}
 .projects-intro{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;flex-wrap:wrap;gap:1rem}
 .proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:1.25rem}
-
 .pcard{
-  background:var(--card);border:1px solid var(--border);
-  border-radius:18px;padding:2rem;
-  transition:all .3s;cursor:pointer;
-  text-decoration:none;color:inherit;display:block;
-  position:relative;overflow:hidden;
+background:var(--card);border:1px solid var(--border);
+border-radius:18px;padding:2rem;
+transition:all .3s;cursor:pointer;
+text-decoration:none;color:inherit;display:block;
+position:relative;overflow:hidden;
 }
 .pcard::after{
-  content:'';position:absolute;inset:0;
-  background:radial-gradient(circle at 80% 20%,rgba(245,158,11,0.08),transparent 60%);
-  opacity:0;transition:opacity .3s;pointer-events:none;
+content:'';position:absolute;inset:0;
+background:radial-gradient(circle at 80% 20%,rgba(245,158,11,0.08),transparent 60%);
+opacity:0;transition:opacity .3s;pointer-events:none;
 }
 .pcard:hover{border-color:var(--accent);transform:translateY(-4px);background:var(--card2)}
 .pcard:hover::after{opacity:1}
 .pcard.featured{
-  grid-column:span 2;
-  background:linear-gradient(135deg,rgba(245,158,11,0.12),rgba(245,158,11,0.02)),var(--card);
-  border-color:var(--celeste);
+grid-column:span 2;
+background:linear-gradient(135deg,rgba(245,158,11,0.12),rgba(245,158,11,0.02)),var(--card);
+border-color:var(--celeste);
 }
 .pcard-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem}
 .pbadge{
-  font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
-  padding:4px 11px;border-radius:100px;font-weight:600;
+font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
+padding:4px 11px;border-radius:100px;font-weight:600;
 }
 .live{background:rgba(74,222,128,0.12);color:var(--success);border:1px solid rgba(74,222,128,0.35)}
 .design{background:rgba(148,163,184,0.12);color:var(--text2);border:1px solid var(--border)}
 .side{background:rgba(251,146,60,0.12);color:var(--warn-ink);border:1px solid rgba(251,146,60,0.4)}
 .plink-btn{
-  width:34px;height:34px;border-radius:9px;
-  background:var(--celeste-tint);border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;
-  color:var(--text2);font-size:16px;text-decoration:none;
-  transition:all .2s;flex-shrink:0;
+width:34px;height:34px;border-radius:9px;
+background:var(--celeste-tint);border:1px solid var(--border);
+display:flex;align-items:center;justify-content:center;
+color:var(--text2);font-size:16px;text-decoration:none;
+transition:all .2s;flex-shrink:0;
 }
 .pcard:hover .plink-btn{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .pimg{
-  width:100%;height:190px;object-fit:cover;border-radius:10px;
-  margin-bottom:1.25rem;border:1px solid var(--border);display:block;
-  filter:brightness(.88) saturate(1.05);transition:filter .3s;
+width:100%;height:190px;object-fit:cover;border-radius:10px;
+margin-bottom:1.25rem;border:1px solid var(--border);display:block;
+filter:brightness(.88) saturate(1.05);transition:filter .3s;
 }
 .pcard.featured .pimg{height:220px}
 .pcard:hover .pimg{filter:brightness(1) saturate(1.2)}
+.pvideo{position:relative;width:100%;padding-bottom:56.25%;border-radius:10px;overflow:hidden;margin-bottom:1.25rem;border:1px solid var(--border);background:var(--bg)}
+.pvideo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ptitle{font-size:1.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:.3rem}
 .psubtitle{font-size:.78rem;color:var(--accent);margin-bottom:.75rem;font-weight:500}
 .pdesc{font-size:.875rem;color:var(--text2);line-height:1.65;font-weight:400;margin-bottom:1.25rem}
 .ptags{display:flex;flex-wrap:wrap;gap:.35rem}
 .ptag{
-  padding:3px 9px;font-size:.72rem;
-  background:var(--bg);
-  border:1px solid var(--border);
-  border-radius:100px;color:var(--text3);
+padding:3px 9px;font-size:.72rem;
+background:var(--bg);
+border:1px solid var(--border);
+border-radius:100px;color:var(--text3);
 }
-
 /* ── CASE STUDIES ── */
 #cases{background:var(--bg2)}
 .cs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-top:3rem}
 .cscard{
-  background:var(--card);border:1px solid var(--border);
-  border-radius:18px;padding:2rem;transition:border-color .2s;
-  display:flex;flex-direction:column;
+background:var(--card);border:1px solid var(--border);
+border-radius:18px;padding:2rem;transition:border-color .2s;
+display:flex;flex-direction:column;
 }
 .cscard:hover{border-color:var(--accent)}
 .cs-co{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);font-weight:600;margin-bottom:.4rem}
@@ -308,61 +298,55 @@ h2.sec-title span{color:var(--ink)}
 .cs-step p strong{color:var(--text);font-weight:600}
 .cscard .ptags{margin-top:auto;padding-top:.5rem}
 .cs-link{
-  align-self:flex-start;margin-top:1.25rem;
-  background:var(--accent);color:var(--on-accent);padding:.6rem 1.4rem;
-  border-radius:100px;font-size:.875rem;font-weight:700;
-  text-decoration:none;transition:all .2s;
+align-self:flex-start;margin-top:1.25rem;
+background:var(--accent);color:var(--on-accent);padding:.6rem 1.4rem;
+border-radius:100px;font-size:.875rem;font-weight:700;
+text-decoration:none;transition:all .2s;
 }
 .cs-link:hover{background:var(--accent-hover);color:var(--on-accent);transform:translateY(-1px)}
-
 /* ── CONTACT ── */
 #contact{background:var(--bg)}
 .contact-wrap{
-  display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;
+display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;
 }
 .contact-links{display:flex;flex-direction:column;gap:.9rem;margin-top:2rem}
 .clink{
-  display:flex;align-items:center;gap:1rem;
-  background:var(--card);border:1px solid var(--border);
-  border-radius:12px;padding:1rem 1.25rem;
-  text-decoration:none;color:var(--text);
-  transition:all .2s;
+display:flex;align-items:center;gap:1rem;
+background:var(--card);border:1px solid var(--border);
+border-radius:12px;padding:1rem 1.25rem;
+text-decoration:none;color:var(--text);
+transition:all .2s;
 }
 .clink:hover{border-color:var(--border-hover);background:var(--card2);transform:translateX(4px)}
 .clink-icon{
-  width:40px;height:40px;border-radius:10px;
-  background:var(--celeste-tint);
-  display:flex;align-items:center;justify-content:center;
-  font-size:18px;flex-shrink:0;
+width:40px;height:40px;border-radius:10px;
+background:var(--celeste-tint);
+display:flex;align-items:center;justify-content:center;
+font-size:18px;flex-shrink:0;
 }
 .clink-lbl{font-size:.75rem;color:var(--text3);margin-bottom:1px}
 .clink-val{font-size:.9rem;font-weight:500}
-
 /* CTA box */
 .cta-box{
-  background:linear-gradient(135deg,rgba(245,158,11,0.10),rgba(245,158,11,0.02)),var(--card);
-  border:1px solid var(--celeste);
-  border-radius:20px;padding:2.5rem;margin-top:2rem;
+background:linear-gradient(135deg,rgba(245,158,11,0.10),rgba(245,158,11,0.02)),var(--card);
+border:1px solid var(--celeste);
+border-radius:20px;padding:2.5rem;margin-top:2rem;
 }
 .cta-box h3{color:var(--text);font-size:1.5rem;font-weight:800;letter-spacing:-.02em;margin-bottom:.5rem}
 .cta-box p{color:var(--text2);font-size:.9rem;margin-bottom:1.5rem;font-weight:400}
-
 .cta-box .btn-primary{background:var(--accent);color:var(--on-accent)}
 .cta-box .btn-primary:hover{background:var(--accent-hover)}
-
 /* ── FOOTER ── */
 footer{
-  border-top:1px solid var(--border);
-  padding:1.75rem 3rem;
-  display:flex;justify-content:space-between;align-items:center;
-  font-size:.8rem;color:var(--text3);
+border-top:1px solid var(--border);
+padding:1.75rem 3rem;
+display:flex;justify-content:space-between;align-items:center;
+font-size:.8rem;color:var(--text3);
 }
 .footer-brand{font-weight:700;color:var(--text);font-size:.9rem}
 .footer-brand span{color:var(--accent)}
-
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 ::selection{background:var(--accent);color:var(--on-accent)}
-
 /* ── ANIMATIONS ── */
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 .hero-left>*{animation:fadeUp .65s ease both}
@@ -373,367 +357,362 @@ h1.hero-name{animation-delay:.2s}
 .hero-btns{animation-delay:.42s}
 .hero-notice{animation-delay:.5s}
 .hero-right{animation:fadeUp .7s .35s ease both}
-
 /* ── RESPONSIVE ── */
 @media(max-width:900px){
-  nav{padding:1rem 1.5rem}
-  .nav-links,.nav-socials{display:none}
-  .hero-inner,.about-grid,.contact-wrap{grid-template-columns:1fr;gap:2.5rem}
-  .hero-right{height:320px}
-  .pcard.featured{grid-column:span 1}
-  .proj-grid,.cs-grid{grid-template-columns:1fr}
-  .stats-row{grid-template-columns:1fr 1fr}
-  footer{flex-direction:column;gap:.5rem;text-align:center}
+nav{padding:1rem 1.5rem}
+.nav-links,.nav-socials{display:none}
+.hero-inner,.about-grid,.contact-wrap{grid-template-columns:1fr;gap:2.5rem}
+.hero-right{height:320px}
+.pcard.featured{grid-column:span 1}
+.proj-grid,.cs-grid{grid-template-columns:1fr}
+.stats-row{grid-template-columns:1fr 1fr}
+footer{flex-direction:column;gap:.5rem;text-align:center}
 }
 </style>
 </head>
 <body>
-
 <!-- NAV -->
 <nav>
-  <a class="nav-logo" href="#">AC<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#cases">Case Studies</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div style="display:flex;align-items:center;gap:1.25rem">
-    <div class="nav-socials">
-      <a class="nav-social" href="mailto:abhinav16pum@gmail.com" title="Email">✉</a>
-      <a class="nav-social" href="https://www.linkedin.com/in/abhichaudhary11/" target="_blank" title="LinkedIn">in</a>
-    </div>
-    <a class="btn-hire" href="mailto:abhinav16pum@gmail.com">Hire Me ↗</a>
-  </div>
+<a class="nav-logo" href="#">AC<span>.</span></a>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#cases">Case Studies</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div style="display:flex;align-items:center;gap:1.25rem">
+<div class="nav-socials">
+<a class="nav-social" href="mailto:abhinav16pum@gmail.com" title="Email">✉</a>
+<a class="nav-social" href="https://www.linkedin.com/in/abhichaudhary11/" target="_blank" title="LinkedIn">in</a>
+</div>
+<a class="btn-hire" href="mailto:abhinav16pum@gmail.com">Hire Me ↗</a>
+</div>
 </nav>
-
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-glow"></div>
-  <div class="hero-watermark">AC</div>
-  <div class="hero-inner">
-    <div class="hero-left">
-      <div class="hero-avail">Available for new opportunities</div>
-      <h1 class="hero-name">Abhinav<br><span class="g">Chaudhary</span></h1>
-      <p class="hero-role">AI Product Manager &amp; <strong>Product Strategist</strong></p>
-      <p class="hero-desc">4+ years across product and delivery, including 3 years owning consumer web and mobile apps end to end. I lead a 5-member team on an AI-powered gig platform for 500K+ students, and use experiment data to decide what ships.</p>
-      <div class="hero-btns">
-        <a class="btn-primary" href="mailto:abhinav16pum@gmail.com">Hire Me →</a>
-        <a class="btn-outline" href="#cases">View Case Studies ◎</a>
-      </div>
-      <div class="hero-notice">
-        <div>🚀 Cut eKYC drop-off <span>42% → 18%</span></div>
-        <div>🤖 Shipped an LLM feature that lifted job posts <span>24%</span></div>
-      </div>
-    </div>
-    <div class="hero-right">
-      <div class="dots"><div class="dot"></div><div class="dot"></div></div>
-      <div class="float-cards">
-        <div class="fcard">
-          <div class="fcard-icon">🤖</div>
-          <div class="fcard-title">AI Agents</div>
-          <div class="fcard-sub">LLM Orchestration</div>
-        </div>
-        <div class="fcard">
-          <div class="fcard-icon">📊</div>
-          <div class="fcard-title">Product Strategy</div>
-          <div class="fcard-sub">PRDs &amp; OKRs</div>
-        </div>
-        <div class="fcard">
-          <div class="fcard-icon">⚡</div>
-          <div class="fcard-title">n8n Automation</div>
-          <div class="fcard-sub">AI Workflows</div>
-        </div>
-        <div class="fcard">
-          <div class="fcard-icon">🧠</div>
-          <div class="fcard-title">RAG Pipelines</div>
-          <div class="fcard-sub">GPT-5 · Claude</div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="hero-glow"></div>
+<div class="hero-watermark">AC</div>
+<div class="hero-inner">
+<div class="hero-left">
+<div class="hero-avail">Available for new opportunities</div>
+<h1 class="hero-name">Abhinav<br><span class="g">Chaudhary</span></h1>
+<p class="hero-role">AI Product Manager &amp; <strong>Product Strategist</strong></p>
+<p class="hero-desc">4+ years across product and delivery, including 3 years owning consumer web and mobile apps end to end. I lead a 5-member team on an AI-powered gig platform for 500K+ students, and use experiment data to decide what ships.</p>
+<div class="hero-btns">
+<a class="btn-primary" href="mailto:abhinav16pum@gmail.com">Hire Me →</a>
+<a class="btn-outline" href="#cases">View Case Studies ◎</a>
+</div>
+<div class="hero-notice">
+<div>🚀 Cut eKYC drop-off <span>42% → 18%</span></div>
+<div>🤖 Shipped an LLM feature that lifted job posts <span>24%</span></div>
+</div>
+</div>
+<div class="hero-right">
+<div class="dots"><div class="dot"></div><div class="dot"></div></div>
+<div class="float-cards">
+<div class="fcard">
+<div class="fcard-icon">🤖</div>
+<div class="fcard-title">AI Agents</div>
+<div class="fcard-sub">LLM Orchestration</div>
+</div>
+<div class="fcard">
+<div class="fcard-icon">📊</div>
+<div class="fcard-title">Product Strategy</div>
+<div class="fcard-sub">PRDs &amp; OKRs</div>
+</div>
+<div class="fcard">
+<div class="fcard-icon">⚡</div>
+<div class="fcard-title">n8n Automation</div>
+<div class="fcard-sub">AI Workflows</div>
+</div>
+<div class="fcard">
+<div class="fcard-icon">🧠</div>
+<div class="fcard-title">RAG Pipelines</div>
+<div class="fcard-sub">GPT-5 · Claude</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- ABOUT -->
 <section id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div>
-        <div class="sec-badge">Background</div>
-        <h2 class="sec-title">About <span>Me</span></h2>
-        <p class="sec-desc">CS-trained PM who speaks both engineering and strategy.</p>
-        <div class="about-skills-grid">
-          <div>
-            <div class="skill-row-label">AI &amp; LLM Stack</div>
-            <div class="skill-pills">
-              <span class="pill">GPT-5</span><span class="pill">Claude</span><span class="pill">RAG</span>
-              <span class="pill">AI Agents</span><span class="pill">Orchestration</span><span class="pill">Prompt Eng.</span>
-              <span class="pill">n8n</span><span class="pill">Lovable</span>
-            </div>
-          </div>
-          <div>
-            <div class="skill-row-label">Product Management</div>
-            <div class="skill-pills">
-              <span class="pill">PRDs</span><span class="pill">User Stories</span><span class="pill">RICE/ICE</span>
-              <span class="pill">A/B Testing</span><span class="pill">OKRs</span><span class="pill">GTM</span>
-              <span class="pill">MVP</span><span class="pill">Agile/Scrum</span>
-            </div>
-          </div>
-          <div>
-            <div class="skill-row-label">Tools &amp; Analytics</div>
-            <div class="skill-pills">
-              <span class="pill">SQL</span><span class="pill">Python</span><span class="pill">Mixpanel</span>
-              <span class="pill">Power BI</span><span class="pill">Figma</span><span class="pill">Balsamiq</span>
-              <span class="pill">Jira</span><span class="pill">Postman</span>
-            </div>
-          </div>
-        </div>
-        <div class="stats-row">
-          <div class="scard"><div class="scard-num">4<span>+</span></div><div class="scard-lbl">Years Experience</div></div>
-          <div class="scard"><div class="scard-num">24<span>%</span></div><div class="scard-lbl">Job Posts Lift (LLM)</div></div>
-          <div class="scard"><div class="scard-num">~12<span>K</span></div><div class="scard-lbl">Users in Q1 (0→1)</div></div>
-        </div>
-      </div>
-      <div class="about-text">
-        <p>I'm a Product Manager with <strong>4+ years across product and delivery</strong>, including 3 years owning consumer web and mobile apps end to end. My Computer Science background lets me work hands-on with LLMs, RAG, AI agents and SQL, and I use experiment data to decide what ships.</p>
-        <p>At <strong>Timbuckdo Innovations</strong> I own the Students App, Website and Employer App for an AI-powered gig platform with 500K+ students, leading a 5-member team from discovery to release. I redesigned eKYC onboarding (drop-off 42% → 18%, verified users +35% in one quarter) and shipped an LLM job-post generator that lifted job posts 24% and platform revenue 8%.</p>
-        <p>At <strong>House Of Web3</strong> I owned strategy, roadmap and 0→1 delivery of a consumer Web3 mobile app, shipping the News &amp; Tech App in 4 months and onboarding ~12,000 users in the first quarter. At <strong>HCL Tech</strong> I translated requirements from Quest Diagnostics into user stories and specs for an enterprise Oracle HCM platform, delivering 15+ features across 8 Agile sprints.</p>
-        <div class="timeline">
-          <div class="titem">
-            <div class="tdate">Jun 2026 – Now</div>
-            <div><div class="trole">Product Manager</div><div class="tco">Timbuckdo Innovations</div></div>
-          </div>
-          <div class="titem">
-            <div class="tdate">Nov 2023 – May 2026</div>
-            <div><div class="trole">Product Manager</div><div class="tco">House Of Web3</div></div>
-          </div>
-          <div class="titem">
-            <div class="tdate">Aug 2022 – Nov 2023</div>
-            <div><div class="trole">Project Analyst</div><div class="tco">HCL Tech</div></div>
-          </div>
-          <div class="titem">
-            <div class="tdate">2018 – 2022</div>
-            <div><div class="trole">B.Tech, Computer Science</div><div class="tco">JSS Academy of Technical Education, Noida</div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="about-grid">
+<div>
+<div class="sec-badge">Background</div>
+<h2 class="sec-title">About <span>Me</span></h2>
+<p class="sec-desc">CS-trained PM who speaks both engineering and strategy.</p>
+<div class="about-skills-grid">
+<div>
+<div class="skill-row-label">AI &amp; LLM Stack</div>
+<div class="skill-pills">
+<span class="pill">GPT-5</span><span class="pill">Claude</span><span class="pill">RAG</span>
+<span class="pill">AI Agents</span><span class="pill">Orchestration</span><span class="pill">Prompt Eng.</span>
+<span class="pill">n8n</span><span class="pill">Lovable</span>
+</div>
+</div>
+<div>
+<div class="skill-row-label">Product Management</div>
+<div class="skill-pills">
+<span class="pill">PRDs</span><span class="pill">User Stories</span><span class="pill">RICE/ICE</span>
+<span class="pill">A/B Testing</span><span class="pill">OKRs</span><span class="pill">GTM</span>
+<span class="pill">MVP</span><span class="pill">Agile/Scrum</span>
+</div>
+</div>
+<div>
+<div class="skill-row-label">Tools &amp; Analytics</div>
+<div class="skill-pills">
+<span class="pill">SQL</span><span class="pill">Python</span><span class="pill">Mixpanel</span>
+<span class="pill">Power BI</span><span class="pill">Figma</span><span class="pill">Balsamiq</span>
+<span class="pill">Jira</span><span class="pill">Postman</span>
+</div>
+</div>
+</div>
+<div class="stats-row">
+<div class="scard"><div class="scard-num">4<span>+</span></div><div class="scard-lbl">Years Experience</div></div>
+<div class="scard"><div class="scard-num">24<span>%</span></div><div class="scard-lbl">Job Posts Lift (LLM)</div></div>
+<div class="scard"><div class="scard-num">~12<span>K</span></div><div class="scard-lbl">Users in Q1 (0→1)</div></div>
+</div>
+</div>
+<div class="about-text">
+<p>I'm a Product Manager with <strong>4+ years across product and delivery</strong>, including 3 years owning consumer web and mobile apps end to end. My Computer Science background lets me work hands-on with LLMs, RAG, AI agents and SQL, and I use experiment data to decide what ships.</p>
+<p>At <strong>Timbuckdo Innovations</strong> I own the Students App, Website and Employer App for an AI-powered gig platform with 500K+ students, leading a 5-member team from discovery to release. I redesigned eKYC onboarding (drop-off 42% → 18%, verified users +35% in one quarter) and shipped an LLM job-post generator that lifted job posts 24% and platform revenue 8%.</p>
+<p>At <strong>House Of Web3</strong> I owned strategy, roadmap and 0→1 delivery of a consumer Web3 mobile app, shipping the News &amp; Tech App in 4 months and onboarding ~12,000 users in the first quarter. At <strong>HCL Tech</strong> I translated requirements from Quest Diagnostics into user stories and specs for an enterprise Oracle HCM platform, delivering 15+ features across 8 Agile sprints.</p>
+<div class="timeline">
+<div class="titem">
+<div class="tdate">Jun 2026 – Now</div>
+<div><div class="trole">Product Manager</div><div class="tco">Timbuckdo Innovations</div></div>
+</div>
+<div class="titem">
+<div class="tdate">Nov 2023 – May 2026</div>
+<div><div class="trole">Product Manager</div><div class="tco">House Of Web3</div></div>
+</div>
+<div class="titem">
+<div class="tdate">Aug 2022 – Nov 2023</div>
+<div><div class="trole">Project Analyst</div><div class="tco">HCL Tech</div></div>
+</div>
+<div class="titem">
+<div class="tdate">2018 – 2022</div>
+<div><div class="trole">B.Tech, Computer Science</div><div class="tco">JSS Academy of Technical Education, Noida</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- PROJECTS -->
 <section id="projects">
-  <div class="container">
-    <div class="projects-intro">
-      <div>
-        <div class="sec-badge">Work</div>
-        <h2 class="sec-title">Products &amp; <span>Prototypes</span></h2>
-        <p class="sec-desc">A live AI product I built myself, plus Figma prototypes from my product work and side projects.</p>
-      </div>
-    </div>
-    <div class="proj-grid">
-
-      <!-- Timbuckdo App featured -->
-      <a class="pcard featured" href="https://www.figma.com/design/5OToNNXbj57M0mGNp92IXp/Timbuckdo-App-1.0?node-id=0-1&t=Rjz4b7fZ0qFMoFNl-0" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge design">◈ Design</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="timbuckdo.jpg" alt="Timbuckdo App" loading="lazy"/>
-        <div class="ptitle">Timbuckdo App</div>
-        <div class="psubtitle">Mobile Application — Figma</div>
-        <p class="pdesc">Latest mobile app design — end-to-end user flows, component systems, and interaction patterns built to handoff-ready Figma standards, reflecting current thinking on UX and feature prioritization.</p>
-        <div class="ptags">
-          <span class="ptag">Figma</span><span class="ptag">Mobile UX</span><span class="ptag">User Flows</span>
-        </div>
-      </a>
-
-      <!-- Timbuckdo Students live -->
-      <a class="pcard" href="https://timbuckdo.com/students" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge live">● Live Product</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="timbuckdo.jpg" alt="Timbuckdo for Students" loading="lazy"/>
-        <div class="ptitle">Timbuckdo for Students</div>
-        <div class="psubtitle">AI-Powered Gig Platform — Product I Own</div>
-        <p class="pdesc">Students earn through part-time gigs, learn on the job and save with brand perks. I own the Students App, Website and Employer App, and shipped the eKYC onboarding redesign and LLM job-post generator.</p>
-        <div class="ptags">
-          <span class="ptag">Live</span><span class="ptag">Gig Platform</span><span class="ptag">eKYC</span><span class="ptag">LLM</span>
-        </div>
-      </a>
-
-      <!-- Timbuckdo Business live -->
-      <a class="pcard" href="https://timbuckdo.com/business" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge live">● Live Product</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="timbuckdo-business.png" alt="Timbuckdo for Business — Pratik Gandhi joins the student gig revolution" loading="lazy" style="object-position:center bottom"/>
-        <div class="ptitle">Timbuckdo for Business</div>
-        <div class="psubtitle">Employer Platform — Product I Own</div>
-        <p class="pdesc">Companies hire verified students for part-time roles and campaigns. I own the Employer App, where the LLM job-post generator turns a recruiter's Hindi or English brief into a structured listing, lifting job posts 24% and revenue 8%.</p>
-        <div class="ptags">
-          <span class="ptag">Live</span><span class="ptag">B2B</span><span class="ptag">Employer App</span><span class="ptag">LLM</span>
-        </div>
-      </a>
-
-      <!-- AABHA BHU -->
-      <a class="pcard" href="https://aabha-o3178tp63-abhinav-c-projects.vercel.app/" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge live">● Live Product</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="aabha-bhu.jpg" alt="AABHA BHU AI Web App" loading="lazy"/>
-        <div class="ptitle">AABHA BHU</div>
-        <div class="psubtitle">AI-Powered Web App — Deployed on Vercel</div>
-        <p class="pdesc">A live AI-powered product built and deployed end-to-end — demonstrating full product ownership from ideation and PRD to production deployment. Built with modern AI tooling and shipped independently, showcasing the ability to go from concept to live product without a dev team.</p>
-        <div class="ptags">
-          <span class="ptag">AI Product</span><span class="ptag">Vercel</span><span class="ptag">Vibe Coding</span>
-          <span class="ptag">Full Deployment</span><span class="ptag">LLM Integration</span>
-        </div>
-      </a>
-
-      <!-- HOW3 App -->
-      <a class="pcard" href="https://www.figma.com/design/ZxjR7529KnfM4QQ5LFw4Er/HOW3-App-MVP?node-id=0-1&t=Q5R7kKkIDlLDfYzU-1" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge design">◈ Design</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="how3-app.jpg" alt="HOW3 Mobile App MVP" loading="lazy"/>
-        <div class="ptitle">HOW3 App — MVP</div>
-        <div class="psubtitle">Mobile Application — Figma</div>
-        <p class="pdesc">MVP design for the HOW3 mobile app, shipped in 4 months and used by ~12,000 users in its first quarter. Rapid prototyping here cut design iterations from 4 to 2.</p>
-        <div class="ptags">
-          <span class="ptag">Figma</span><span class="ptag">MVP</span><span class="ptag">Mobile UX</span><span class="ptag">User Flows</span>
-        </div>
-      </a>
-
-      <!-- HOW3 Admin -->
-      <a class="pcard" href="https://www.figma.com/design/zOg6tw3GSXit3kfYZrUBVM/Admin-Panel?node-id=0-1&t=EwSEipcYFQ2GW2x2-1" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge design">◈ Design</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="how3-admin.jpg" alt="HOW3 Admin Panel Dashboard" loading="lazy"/>
-        <div class="ptitle">HOW3 Admin Panel</div>
-        <div class="psubtitle">B2B Dashboard — Figma</div>
-        <p class="pdesc">Enterprise-grade admin panel for the HOW3 platform — data management, user controls, analytics dashboards, and operational workflows designed for internal teams with clarity and efficiency as core principles.</p>
-        <div class="ptags">
-          <span class="ptag">Figma</span><span class="ptag">Dashboard</span><span class="ptag">B2B</span><span class="ptag">Analytics</span>
-        </div>
-      </a>
-
-      <!-- Shoefy -->
-      <a class="pcard" href="https://www.figma.com/design/Dm2W9XM1XhcBstCF1wmEE9/Shoefy-App?node-id=1-520&t=KTflENXUny8tiU2p-1" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge side">✦ Side Project</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="shoefy.jpg" alt="Shoefy E-commerce App" loading="lazy"/>
-        <div class="ptitle">Shoefy App</div>
-        <div class="psubtitle">E-commerce Mobile — Figma</div>
-        <p class="pdesc">Polished e-commerce mobile app concept for footwear — focused on discovery, personalization, and conversion with smart filtering and an optimized checkout experience.</p>
-        <div class="ptags">
-          <span class="ptag">Figma</span><span class="ptag">E-commerce</span><span class="ptag">Mobile</span><span class="ptag">UI Design</span>
-        </div>
-      </a>
-
-      <!-- Career Page -->
-      <a class="pcard" href="https://www.figma.com/design/5MsHs4Gles0elrxn4e8qca/HOW-3-Career-Page?node-id=0-1&t=djeQ9Vnd10YCtPig-1" target="_blank">
-        <div class="pcard-top">
-          <span class="pbadge side">✦ Side Project</span>
-          <div class="plink-btn">↗</div>
-        </div>
-        <img class="pimg" src="career-page.jpg" alt="HOW3 Career Page" loading="lazy"/>
-        <div class="ptitle">HOW3 Career Page</div>
-        <div class="psubtitle">Web Landing Page — Figma</div>
-        <p class="pdesc">Careers landing page for HOW3 — attracting top talent with compelling copy hierarchy, role listings, and culture storytelling. Balances brand identity with conversion-optimized layout.</p>
-        <div class="ptags">
-          <span class="ptag">Figma</span><span class="ptag">Web Design</span><span class="ptag">Landing Page</span><span class="ptag">Brand</span>
-        </div>
-      </a>
-
-    </div>
-  </div>
+<div class="container">
+<div class="projects-intro">
+<div>
+<div class="sec-badge">Work</div>
+<h2 class="sec-title">Products &amp; <span>Prototypes</span></h2>
+<p class="sec-desc">A live AI product I built myself, plus Figma prototypes from my product work and side projects.</p>
+</div>
+</div>
+<div class="proj-grid">
+<!-- Most Recent Project -->
+<div class="pcard featured">
+<div class="pcard-top">
+<span class="pbadge side">✦ Latest</span>
+<a class="plink-btn" href="https://www.loom.com/share/ad127e97a60840b7b589a4c81c603163" target="_blank" title="Open video in Loom">↗</a>
+</div>
+<div class="pvideo">
+<iframe src="https://www.loom.com/embed/ad127e97a60840b7b589a4c81c603163" title="Most Recent Project — AI Storefront for Creators" allowfullscreen loading="lazy"></iframe>
+</div>
+<div class="ptitle">Most Recent Project</div>
+<div class="psubtitle">AI Storefront for Creators — Video Demo</div>
+<p class="pdesc">An AI storefront generator for influencers and creators. Pick a template and persona (the demo uses a travel-and-adventure creator) and a complete store profile is generated in about 10 seconds. From the dashboard, creators add cover and profile photos, service images, colors, testimonials and contact details, then publish a shareable link. They can also regenerate the whole store, for example to add a new service.</p>
+<div class="ptags">
+<span class="ptag">AI Product</span><span class="ptag">LLM</span><span class="ptag">Creator Tools</span><span class="ptag">Prototype</span>
+</div>
+</div>
+<!-- Timbuckdo App featured -->
+<a class="pcard featured" href="https://www.figma.com/design/5OToNNXbj57M0mGNp92IXp/Timbuckdo-App-1.0?node-id=0-1&t=Rjz4b7fZ0qFMoFNl-0" target="_blank">
+<div class="pcard-top">
+<span class="pbadge design">◈ Design</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="timbuckdo.jpg" alt="Timbuckdo App" loading="lazy"/>
+<div class="ptitle">Timbuckdo App</div>
+<div class="psubtitle">Mobile Application — Figma</div>
+<p class="pdesc">Latest mobile app design — end-to-end user flows, component systems, and interaction patterns built to handoff-ready Figma standards, reflecting current thinking on UX and feature prioritization.</p>
+<div class="ptags">
+<span class="ptag">Figma</span><span class="ptag">Mobile UX</span><span class="ptag">User Flows</span>
+</div>
+</a>
+<!-- Timbuckdo Students live -->
+<a class="pcard" href="https://timbuckdo.com/students" target="_blank">
+<div class="pcard-top">
+<span class="pbadge live">● Live Product</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="timbuckdo.jpg" alt="Timbuckdo for Students" loading="lazy"/>
+<div class="ptitle">Timbuckdo for Students</div>
+<div class="psubtitle">AI-Powered Gig Platform — Product I Own</div>
+<p class="pdesc">Students earn through part-time gigs, learn on the job and save with brand perks. I own the Students App, Website and Employer App, and shipped the eKYC onboarding redesign and LLM job-post generator.</p>
+<div class="ptags">
+<span class="ptag">Live</span><span class="ptag">Gig Platform</span><span class="ptag">eKYC</span><span class="ptag">LLM</span>
+</div>
+</a>
+<!-- Timbuckdo Business live -->
+<a class="pcard" href="https://timbuckdo.com/business" target="_blank">
+<div class="pcard-top">
+<span class="pbadge live">● Live Product</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="timbuckdo-business.png" alt="Timbuckdo for Business — Pratik Gandhi joins the student gig revolution" loading="lazy" style="object-position:center bottom"/>
+<div class="ptitle">Timbuckdo for Business</div>
+<div class="psubtitle">Employer Platform — Product I Own</div>
+<p class="pdesc">Companies hire verified students for part-time roles and campaigns. I own the Employer App, where the LLM job-post generator turns a recruiter's Hindi or English brief into a structured listing, lifting job posts 24% and revenue 8%.</p>
+<div class="ptags">
+<span class="ptag">Live</span><span class="ptag">B2B</span><span class="ptag">Employer App</span><span class="ptag">LLM</span>
+</div>
+</a>
+<!-- AABHA BHU -->
+<a class="pcard" href="https://aabha-o3178tp63-abhinav-c-projects.vercel.app/" target="_blank">
+<div class="pcard-top">
+<span class="pbadge live">● Live Product</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="aabha-bhu.jpg" alt="AABHA BHU AI Web App" loading="lazy"/>
+<div class="ptitle">AABHA BHU</div>
+<div class="psubtitle">AI-Powered Web App — Deployed on Vercel</div>
+<p class="pdesc">A live AI-powered product built and deployed end-to-end — demonstrating full product ownership from ideation and PRD to production deployment. Built with modern AI tooling and shipped independently, showcasing the ability to go from concept to live product without a dev team.</p>
+<div class="ptags">
+<span class="ptag">AI Product</span><span class="ptag">Vercel</span><span class="ptag">Vibe Coding</span>
+<span class="ptag">Full Deployment</span><span class="ptag">LLM Integration</span>
+</div>
+</a>
+<!-- HOW3 App -->
+<a class="pcard" href="https://www.figma.com/design/ZxjR7529KnfM4QQ5LFw4Er/HOW3-App-MVP?node-id=0-1&t=Q5R7kKkIDlLDfYzU-1" target="_blank">
+<div class="pcard-top">
+<span class="pbadge design">◈ Design</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="how3-app.jpg" alt="HOW3 Mobile App MVP" loading="lazy"/>
+<div class="ptitle">HOW3 App — MVP</div>
+<div class="psubtitle">Mobile Application — Figma</div>
+<p class="pdesc">MVP design for the HOW3 mobile app, shipped in 4 months and used by ~12,000 users in its first quarter. Rapid prototyping here cut design iterations from 4 to 2.</p>
+<div class="ptags">
+<span class="ptag">Figma</span><span class="ptag">MVP</span><span class="ptag">Mobile UX</span><span class="ptag">User Flows</span>
+</div>
+</a>
+<!-- HOW3 Admin -->
+<a class="pcard" href="https://www.figma.com/design/zOg6tw3GSXit3kfYZrUBVM/Admin-Panel?node-id=0-1&t=EwSEipcYFQ2GW2x2-1" target="_blank">
+<div class="pcard-top">
+<span class="pbadge design">◈ Design</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="how3-admin.jpg" alt="HOW3 Admin Panel Dashboard" loading="lazy"/>
+<div class="ptitle">HOW3 Admin Panel</div>
+<div class="psubtitle">B2B Dashboard — Figma</div>
+<p class="pdesc">Enterprise-grade admin panel for the HOW3 platform — data management, user controls, analytics dashboards, and operational workflows designed for internal teams with clarity and efficiency as core principles.</p>
+<div class="ptags">
+<span class="ptag">Figma</span><span class="ptag">Dashboard</span><span class="ptag">B2B</span><span class="ptag">Analytics</span>
+</div>
+</a>
+<!-- Shoefy -->
+<a class="pcard" href="https://www.figma.com/design/Dm2W9XM1XhcBstCF1wmEE9/Shoefy-App?node-id=1-520&t=KTflENXUny8tiU2p-1" target="_blank">
+<div class="pcard-top">
+<span class="pbadge side">✦ Side Project</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="shoefy.jpg" alt="Shoefy E-commerce App" loading="lazy"/>
+<div class="ptitle">Shoefy App</div>
+<div class="psubtitle">E-commerce Mobile — Figma</div>
+<p class="pdesc">Polished e-commerce mobile app concept for footwear — focused on discovery, personalization, and conversion with smart filtering and an optimized checkout experience.</p>
+<div class="ptags">
+<span class="ptag">Figma</span><span class="ptag">E-commerce</span><span class="ptag">Mobile</span><span class="ptag">UI Design</span>
+</div>
+</a>
+<!-- Career Page -->
+<a class="pcard" href="https://www.figma.com/design/5MsHs4Gles0elrxn4e8qca/HOW-3-Career-Page?node-id=0-1&t=djeQ9Vnd10YCtPig-1" target="_blank">
+<div class="pcard-top">
+<span class="pbadge side">✦ Side Project</span>
+<div class="plink-btn">↗</div>
+</div>
+<img class="pimg" src="career-page.jpg" alt="HOW3 Career Page" loading="lazy"/>
+<div class="ptitle">HOW3 Career Page</div>
+<div class="psubtitle">Web Landing Page — Figma</div>
+<p class="pdesc">Careers landing page for HOW3 — attracting top talent with compelling copy hierarchy, role listings, and culture storytelling. Balances brand identity with conversion-optimized layout.</p>
+<div class="ptags">
+<span class="ptag">Figma</span><span class="ptag">Web Design</span><span class="ptag">Landing Page</span><span class="ptag">Brand</span>
+</div>
+</a>
+</div>
+</div>
 </section>
-
 <!-- CASE STUDIES -->
 <section id="cases">
-  <div class="container">
-    <div class="sec-badge">Impact</div>
-    <h2 class="sec-title">Case <span>Studies</span></h2>
-    <p class="sec-desc">The problems I owned, what I did about them, and what changed.</p>
-    <div class="cs-grid">
-
-      <div class="cscard">
-        <div class="cs-co">Timbuckdo Innovations</div>
-        <div class="cs-metric">42% → 18%</div>
-        <div class="cs-metric-lbl">eKYC funnel drop-off</div>
-        <div class="cs-title">eKYC Onboarding Redesign</div>
-        <div class="cs-step"><div class="cs-step-lbl">Problem</div><p>Students signed up and stayed active but rarely applied. 42% dropped off at KYC, which was manual and took <strong>4–5 days</strong>.</p></div>
-        <div class="cs-step"><div class="cs-step-lbl">What I did</div><p>Launched instant DigiLocker verification via Decentro within a week, had the team build a cheaper direct integration in parallel, and kept manual upload as a fallback.</p></div>
-        <div class="cs-step"><div class="cs-step-lbl">Outcome</div><p>Drop-off cut to <strong>18%</strong>; verified users grew <strong>35%</strong> in one quarter.</p></div>
-        <div class="ptags"><span class="ptag">Funnel Analysis</span><span class="ptag">eKYC</span><span class="ptag">DigiLocker</span><span class="ptag">Build vs Buy</span></div>
-        <a class="cs-link" href="ekyc-case-study.html">Read full case study →</a>
-      </div>
-
-      <div class="cscard">
-        <div class="cs-co">Timbuckdo Innovations</div>
-        <div class="cs-metric">+24%</div>
-        <div class="cs-metric-lbl">job posts · +8% platform revenue</div>
-        <div class="cs-title">LLM Job-Post Generator</div>
-        <div class="cs-step"><div class="cs-step-lbl">Problem</div><p>Employers bought subscriptions and started job posts, but small business owners got stuck on <strong>skills and job details</strong> and never finished.</p></div>
-        <div class="cs-step"><div class="cs-step-lbl">What I did</div><p>Let employers <strong>speak or type</strong> the role in <strong>Hindi or English</strong>; Claude drafts the full post (title, description, skills, tags, pay range) for them to review and edit.</p></div>
-        <div class="cs-step"><div class="cs-step-lbl">Outcome</div><p>Job posts up <strong>24% in 2 months</strong>, more applications and subscriptions, and platform revenue up <strong>8%</strong>.</p></div>
-        <div class="ptags"><span class="ptag">LLM</span><span class="ptag">Claude</span><span class="ptag">Voice + Text</span><span class="ptag">Employer Portal</span></div>
-        <a class="cs-link" href="job-post-case-study.html">Read full case study →</a>
-      </div>
-
-    </div>
-  </div>
+<div class="container">
+<div class="sec-badge">Impact</div>
+<h2 class="sec-title">Case <span>Studies</span></h2>
+<p class="sec-desc">The problems I owned, what I did about them, and what changed.</p>
+<div class="cs-grid">
+<div class="cscard">
+<div class="cs-co">Timbuckdo Innovations</div>
+<div class="cs-metric">42% → 18%</div>
+<div class="cs-metric-lbl">eKYC funnel drop-off</div>
+<div class="cs-title">eKYC Onboarding Redesign</div>
+<div class="cs-step"><div class="cs-step-lbl">Problem</div><p>Students signed up and stayed active but rarely applied. 42% dropped off at KYC, which was manual and took <strong>4–5 days</strong>.</p></div>
+<div class="cs-step"><div class="cs-step-lbl">What I did</div><p>Launched instant DigiLocker verification via Decentro within a week, had the team build a cheaper direct integration in parallel, and kept manual upload as a fallback.</p></div>
+<div class="cs-step"><div class="cs-step-lbl">Outcome</div><p>Drop-off cut to <strong>18%</strong>; verified users grew <strong>35%</strong> in one quarter.</p></div>
+<div class="ptags"><span class="ptag">Funnel Analysis</span><span class="ptag">eKYC</span><span class="ptag">DigiLocker</span><span class="ptag">Build vs Buy</span></div>
+<a class="cs-link" href="ekyc-case-study.html">Read full case study →</a>
+</div>
+<div class="cscard">
+<div class="cs-co">Timbuckdo Innovations</div>
+<div class="cs-metric">+24%</div>
+<div class="cs-metric-lbl">job posts · +8% platform revenue</div>
+<div class="cs-title">LLM Job-Post Generator</div>
+<div class="cs-step"><div class="cs-step-lbl">Problem</div><p>Employers bought subscriptions and started job posts, but small business owners got stuck on <strong>skills and job details</strong> and never finished.</p></div>
+<div class="cs-step"><div class="cs-step-lbl">What I did</div><p>Let employers <strong>speak or type</strong> the role in <strong>Hindi or English</strong>; Claude drafts the full post (title, description, skills, tags, pay range) for them to review and edit.</p></div>
+<div class="cs-step"><div class="cs-step-lbl">Outcome</div><p>Job posts up <strong>24% in 2 months</strong>, more applications and subscriptions, and platform revenue up <strong>8%</strong>.</p></div>
+<div class="ptags"><span class="ptag">LLM</span><span class="ptag">Claude</span><span class="ptag">Voice + Text</span><span class="ptag">Employer Portal</span></div>
+<a class="cs-link" href="job-post-case-study.html">Read full case study →</a>
+</div>
+</div>
+</div>
 </section>
-
 <!-- CONTACT -->
 <section id="contact">
-  <div class="container">
-    <div class="contact-wrap">
-      <div>
-        <div class="sec-badge">Let's Connect</div>
-        <h2 class="sec-title">Open to <span>AI PM</span> Roles</h2>
-        <p class="sec-desc">Actively looking for AI Product Manager roles where I can help ship products that leverage LLMs, AI agents, and emerging AI capabilities.</p>
-        <div class="contact-links">
-          <a class="clink" href="mailto:abhinav16pum@gmail.com">
-            <div class="clink-icon">✉</div>
-            <div><div class="clink-lbl">Email</div><div class="clink-val">abhinav16pum@gmail.com</div></div>
-          </a>
-          <a class="clink" href="tel:+918303229146">
-            <div class="clink-icon">📞</div>
-            <div><div class="clink-lbl">Phone</div><div class="clink-val">+91 83032 29146</div></div>
-          </a>
-          <a class="clink" href="https://aabha-o3178tp63-abhinav-c-projects.vercel.app/" target="_blank">
-            <div class="clink-icon">🌐</div>
-            <div><div class="clink-lbl">Live Project</div><div class="clink-val">AABHA BHU — Vercel ↗</div></div>
-          </a>
-        </div>
-      </div>
-      <div>
-        <div class="cta-box">
-          <h3>Let's Build Something Together</h3>
-          <p>Whether it's a full-time AI PM role, a product strategy consultation, or a quick chat about AI — I'm always open. Reach out and let's talk.</p>
-          <a class="btn-primary" href="mailto:abhinav16pum@gmail.com">Send a Message →</a>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="contact-wrap">
+<div>
+<div class="sec-badge">Let's Connect</div>
+<h2 class="sec-title">Open to <span>AI PM</span> Roles</h2>
+<p class="sec-desc">Actively looking for AI Product Manager roles where I can help ship products that leverage LLMs, AI agents, and emerging AI capabilities.</p>
+<div class="contact-links">
+<a class="clink" href="mailto:abhinav16pum@gmail.com">
+<div class="clink-icon">✉</div>
+<div><div class="clink-lbl">Email</div><div class="clink-val">abhinav16pum@gmail.com</div></div>
+</a>
+<a class="clink" href="tel:+918303229146">
+<div class="clink-icon">📞</div>
+<div><div class="clink-lbl">Phone</div><div class="clink-val">+91 83032 29146</div></div>
+</a>
+<a class="clink" href="https://aabha-o3178tp63-abhinav-c-projects.vercel.app/" target="_blank">
+<div class="clink-icon">🌐</div>
+<div><div class="clink-lbl">Live Project</div><div class="clink-val">AABHA BHU — Vercel ↗</div></div>
+</a>
+</div>
+</div>
+<div>
+<div class="cta-box">
+<h3>Let's Build Something Together</h3>
+<p>Whether it's a full-time AI PM role, a product strategy consultation, or a quick chat about AI — I'm always open. Reach out and let's talk.</p>
+<a class="btn-primary" href="mailto:abhinav16pum@gmail.com">Send a Message →</a>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- FOOTER -->
 <footer>
-  <span class="footer-brand">Abhinav<span>.</span>Chaudhary</span>
-  <span>AI Product Manager · Bengaluru, India · 2026</span>
-  <span>Built with product thinking ✦</span>
+<span class="footer-brand">Abhinav<span>.</span>Chaudhary</span>
+<span>AI Product Manager · Bengaluru, India · 2026</span>
+<span>Built with product thinking ✦</span>
 </footer>
-
 </body>
 </html>
