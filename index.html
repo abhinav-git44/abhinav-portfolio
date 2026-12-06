@@ -269,6 +269,11 @@ filter:brightness(.88) saturate(1.05);transition:filter .3s;
 .pcard:hover .pimg{filter:brightness(1) saturate(1.2)}
 .pvideo{position:relative;width:100%;padding-bottom:56.25%;border-radius:10px;overflow:hidden;margin-bottom:1.25rem;border:1px solid var(--border);background:var(--bg)}
 .pvideo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pcard.latest{grid-column:1/-1;cursor:default;display:grid;grid-template-columns:1.5fr 1fr;gap:1.25rem 2.25rem;align-items:center;background:linear-gradient(135deg,rgba(245,158,11,0.12),rgba(245,158,11,0.02)),var(--card);border-color:var(--celeste)}
+.pcard.latest:hover{transform:none;background:linear-gradient(135deg,rgba(245,158,11,0.12),rgba(245,158,11,0.02)),var(--card)}
+.pcard.latest .pcard-top{grid-column:1/-1;margin-bottom:0}
+.pcard.latest .pvideo{margin-bottom:0}
+.pcard.latest .ptitle{font-size:1.6rem}
 .ptitle{font-size:1.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:.3rem}
 .psubtitle{font-size:.78rem;color:var(--accent);margin-bottom:.75rem;font-weight:500}
 .pdesc{font-size:.875rem;color:var(--text2);line-height:1.65;font-weight:400;margin-bottom:1.25rem}
@@ -364,6 +369,7 @@ nav{padding:1rem 1.5rem}
 .hero-inner,.about-grid,.contact-wrap{grid-template-columns:1fr;gap:2.5rem}
 .hero-right{height:320px}
 .pcard.featured{grid-column:span 1}
+.pcard.latest{grid-template-columns:1fr}
 .proj-grid,.cs-grid{grid-template-columns:1fr}
 .stats-row{grid-template-columns:1fr 1fr}
 footer{flex-direction:column;gap:.5rem;text-align:center}
@@ -512,7 +518,7 @@ footer{flex-direction:column;gap:.5rem;text-align:center}
 </div>
 <div class="proj-grid">
 <!-- Most Recent Project -->
-<div class="pcard featured">
+<div class="pcard latest">
 <div class="pcard-top">
 <span class="pbadge side">✦ Latest</span>
 <a class="plink-btn" href="https://www.loom.com/share/ad127e97a60840b7b589a4c81c603163" target="_blank" title="Open video in Loom">↗</a>
@@ -520,11 +526,13 @@ footer{flex-direction:column;gap:.5rem;text-align:center}
 <div class="pvideo">
 <iframe src="https://www.loom.com/embed/ad127e97a60840b7b589a4c81c603163" title="Most Recent Project — AI Storefront for Creators" allowfullscreen loading="lazy"></iframe>
 </div>
+<div class="platest-body">
 <div class="ptitle">Most Recent Project</div>
 <div class="psubtitle">AI Storefront for Creators — Video Demo</div>
 <p class="pdesc">An AI storefront generator for influencers and creators. Pick a template and persona (the demo uses a travel-and-adventure creator) and a complete store profile is generated in about 10 seconds. From the dashboard, creators add cover and profile photos, service images, colors, testimonials and contact details, then publish a shareable link. They can also regenerate the whole store, for example to add a new service.</p>
 <div class="ptags">
 <span class="ptag">AI Product</span><span class="ptag">LLM</span><span class="ptag">Creator Tools</span><span class="ptag">Prototype</span>
+</div>
 </div>
 </div>
 <!-- Timbuckdo App featured -->
